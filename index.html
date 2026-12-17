@@ -12,6 +12,8 @@
   body { margin: 0; }
   main { max-width: 720px; margin: 0 auto; background: #fff; }
   main img { display: block; width: 100%; height: auto; }
+  /* ページの切り替わりごとに、2行分の白い余白を入れる */
+  main img + img { margin-top: 3.2em; }
   #top { position: fixed; right: 14px; bottom: 14px; width: 44px; height: 44px; border: 0; border-radius: 50%;
          background: rgba(0,0,0,.6); color: #fff; font-size: 20px; line-height: 44px; text-align: center;
          cursor: pointer; opacity: 0; transition: opacity .2s; }
